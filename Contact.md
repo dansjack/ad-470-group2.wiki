@@ -1,7 +1,7 @@
 # Contact 
 
 ## How we communicate
-Async communication: Slack + Github Issues  
+Async communication: Slack, Github Issues, and our documentation pages in [Google Drive](https://drive.google.com/drive/folders/1mfnlI7I-Mfat_fMyv89SyWWkUGislt1z?usp=sharing)  
 Live Discussions: Google Meet (or another video conferencing app)
 
 ## Contact Info
