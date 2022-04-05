@@ -13,4 +13,4 @@ Live Discussions: Google Meet (or another video conferencing app)
 ## Contact Info
 | Name  | Contact Info |
 | ------------- | ------------- |
-| Jeff Wicorek | email: jeffwicorek@gmail.com<br>slack: `@Jeffrey Wicorek.`<br>github: `jflands23` |
+| Jeff Wicorek | email: jeffwicorek@gmail.com<br>slack: `@Jeffrey Wicorek`<br>github: `jflands23` |
