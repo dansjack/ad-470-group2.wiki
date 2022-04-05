@@ -8,3 +8,9 @@ Live Discussions: Google Meet (or another video conferencing app)
 | Name  | Contact Info |
 | ------------- | ------------- |
 | Dan Jack | email: dan.jack@hey.com<br>slack: `@Dan J.`<br>github: `dansjack` |
+
+
+## Contact Info
+| Name  | Contact Info |
+| ------------- | ------------- |
+| Jeff Wicorek | email: jeffwicorek@gmail.com<br>slack: `@Jeffrey Wicorek.`<br>github: `jflands23` |
