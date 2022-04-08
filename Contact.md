@@ -7,4 +7,4 @@ Live Discussions: Google Meet (or another video conferencing app)
 | ------------- | ------------- |
 | Dan Jack | email: dan.jack@hey.com<br>slack: `@Dan J.`<br>github: `dansjack` |
 | Jeff Wicorek | email: jeffwicorek@gmail.com<br>slack: `@Jeffrey Wicorek`<br>github: `jflands23` |
-| Abenezer Taddesse | email: abenezer206@gmail.ocm<br>slack: `@Abenezer Taddesse`<br>github: `Abenezer1041` |
+| Abenezer Taddesse | email: abenezer206@gmail.com<br>slack: `@Abenezer Taddesse`<br>github: `Abenezer1041` |
